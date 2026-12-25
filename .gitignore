@@ -1,0 +1,56 @@
+# ============================================================
+# Secrets & Credentials (NEVER commit these!)
+# ============================================================
+.env
+.env.*
+data/settings.json
+data/client_secret.json
+data/youtube_tokens.json
+*client_secret*.json
+*token*.json
+
+# ============================================================
+# Runtime Data, Logs & Generated Media
+# ============================================================
+data/videos/
+data/cache/
+data/history.json
+data/styles.json
+data/*.log
+*.log
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.mkv
+server.pid
+*TEMP_MPY*
+
+# ============================================================
+# Python & Virtual Environment
+# ============================================================
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# ============================================================
+# Local / Temporary & Duplicate Files
+# ============================================================
+scratch/
+setup_auto_start.bat
+*.lnk
+
+# ============================================================
+# IDE & OS Files
+# ============================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

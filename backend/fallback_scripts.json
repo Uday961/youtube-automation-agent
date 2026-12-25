@@ -1,0 +1,543 @@
+{
+  "fun_facts": [
+    {
+      "title": "3 Mind-Blowing Space Facts You Didn't Know! 🌌",
+      "description": "Did you know these crazy facts about our universe? Subscribe for more daily facts! #space #facts #science #universe #shorts",
+      "tags": ["space", "facts", "science", "universe", "shorts"],
+      "segments": [
+        {"text": "Did you know that space is completely silent?", "visual_keyword": "galaxy space nebula"},
+        {"text": "That's because there is no atmosphere in space for sound waves to travel.", "visual_keyword": "orbit earth stars"},
+        {"text": "Also, one day on Venus is longer than one year on Earth!", "visual_keyword": "venus planet space"},
+        {"text": "Lastly, there are more trees on Earth than stars in the Milky Way galaxy.", "visual_keyword": "forest trees nature aerial"}
+      ]
+    },
+    {
+      "title": "Why is the ocean blue? 🌊",
+      "description": "The science behind why our oceans look blue. Subscribe for daily science facts! #ocean #science #facts #nature #shorts",
+      "tags": ["ocean", "science", "facts", "nature", "shorts"],
+      "segments": [
+        {"text": "Have you ever wondered why the ocean looks blue?", "visual_keyword": "ocean waves aerial"},
+        {"text": "It is not because it reflects the sky, but because of how water absorbs light.", "visual_keyword": "sunlight underwater ocean"},
+        {"text": "Water absorbs red, yellow, and green wavelengths, but lets blue light pass through.", "visual_keyword": "coral reef blue water"},
+        {"text": "So, the blue light scatters back to our eyes, making the sea look beautifully blue.", "visual_keyword": "waves beach sunset"}
+      ]
+    },
+    {
+      "title": "The Secrets of the Octopus 🐙",
+      "description": "Octopuses are practically aliens! Check out these insane facts. #octopus #nature #facts #ocean #shorts",
+      "tags": ["octopus", "nature", "facts", "ocean", "shorts"],
+      "segments": [
+        {"text": "An octopus has three hearts and blue blood flowing through its body.", "visual_keyword": "octopus underwater swim"},
+        {"text": "Two hearts pump blood to the gills, while the third pumps it to the rest of the body.", "visual_keyword": "coral reef marine life"},
+        {"text": "Even crazier, they have nine brains! One central brain and eight mini-brains in their arms.", "visual_keyword": "underwater deep sea ocean"},
+        {"text": "This lets them control each arm independently, making them master escape artists.", "visual_keyword": "octopus camouflage hiding"}
+      ]
+    },
+    {
+      "title": "Honey: The Food That Never Spoils 🍯",
+      "description": "Archaeologists found 3,000-year-old honey that is still edible! #honey #history #science #facts #food #shorts",
+      "tags": ["honey", "history", "science", "facts", "food", "shorts"],
+      "segments": [
+        {"text": "Did you know that honey is the only food that never spoils?", "visual_keyword": "honey jar spoon dripping"},
+        {"text": "Archaeologists have found pots of honey in ancient Egyptian tombs that are over three thousand years old.", "visual_keyword": "egyptian pyramid desert"},
+        {"text": "And believe it or not, it is still perfectly edible!", "visual_keyword": "honeycomb bees farm"},
+        {"text": "The low moisture and high acidity of honey make it impossible for bacteria to grow.", "visual_keyword": "honey pouring splash"}
+      ]
+    },
+    {
+      "title": "Your Body is Made of Stardust! ⭐",
+      "description": "The cosmic connection inside our own bodies. #science #humanbody #space #facts #shorts",
+      "tags": ["science", "humanbody", "space", "facts", "shorts"],
+      "segments": [
+        {"text": "Every single atom in your body was once inside an exploding star.", "visual_keyword": "supernova explosion cosmos space"},
+        {"text": "The carbon in your muscles and the iron in your blood were forged in giant stars billions of years ago.", "visual_keyword": "nebula stars galaxy space"},
+        {"text": "When those stars died, they scattered these elements across the universe.", "visual_keyword": "cosmic dust galaxy rotating"},
+        {"text": "So, quite literally, you are made of stardust. Keep shining!", "visual_keyword": "night sky milky way starry"}
+      ]
+    },
+    {
+      "title": "The Most Powerful Muscle in Your Body 💪",
+      "description": "Which muscle in the human body is the strongest? #humanbody #muscle #science #facts #shorts",
+      "tags": ["humanbody", "muscle", "science", "facts", "shorts"],
+      "segments": [
+        {"text": "You might think the strongest muscle is in your arm or leg, but you'd be wrong.", "visual_keyword": "gym athlete lifting weights"},
+        {"text": "Based on weight, the strongest muscle in the human body is the masseter, or jaw muscle.", "visual_keyword": "man chewing smiling"},
+        {"text": "It can close your teeth with a force of up to two hundred pounds!", "visual_keyword": "skull jaw muscle closeup"},
+        {"text": "So next time you chew on something tough, thank your super-strong jaw.", "visual_keyword": "eating food delicious bite"}
+      ]
+    },
+    {
+      "title": "Cleopatra and the iPhone 📱",
+      "description": "A mind-bending fact about time and history. #history #time #facts #cleopatra #shorts",
+      "tags": ["history", "time", "facts", "cleopatra", "shorts"],
+      "segments": [
+        {"text": "Cleopatra, the last active ruler of Ptolemaic Egypt, lived closer to the release of the iPhone than to the building of the Great Pyramids.", "visual_keyword": "ancient egypt sphinx ruins"},
+        {"text": "The pyramids were built around twenty-five hundred B C.", "visual_keyword": "giza pyramids sunset desert"},
+        {"text": "While Cleopatra lived around thirty B C, and the first iPhone was released in two thousand seven.", "visual_keyword": "iphone smartphone typing"},
+        {"text": "History is much closer and more connected than we often realize.", "visual_keyword": "hourglass sand flowing time"}
+      ]
+    },
+    {
+      "title": "Why Bananas are Actually Berries 🍌",
+      "description": "Botanical facts that will confuse you. #botany #facts #food #banana #strawberry #shorts",
+      "tags": ["botany", "facts", "food", "banana", "strawberry", "shorts"],
+      "segments": [
+        {"text": "In botany, bananas are classified as berries, but strawberries are not!", "visual_keyword": "bananas pile yellow fruits"},
+        {"text": "A true berry is a fleshy fruit produced from a single ovary.", "visual_keyword": "berry farm fresh harvest"},
+        {"text": "Bananas fit this definition perfectly, while strawberries develop from a flower with multiple ovaries.", "visual_keyword": "strawberries macro red"},
+        {"text": "Nature has a funny way of categorizing the foods we eat every day.", "visual_keyword": "fruits salad mix color"}
+      ]
+    }
+  ],
+  "stoic_quotes": [
+    {
+      "title": "How to stay calm under pressure 🧘‍♂️ | Stoic Wisdom",
+      "description": "Marcus Aurelius on maintaining inner peace. Subscribe for daily motivation. #stoic #motivation #quotes #philosophy #shorts",
+      "tags": ["stoic", "motivation", "quotes", "philosophy", "shorts"],
+      "segments": [
+        {"text": "You have power over your mind, not outside events.", "visual_keyword": "meditation calm lake sunrise"},
+        {"text": "Realize this, and you will find strength.", "visual_keyword": "mountain climber peak sun"},
+        {"text": "The happiness of your life depends upon the quality of your thoughts.", "visual_keyword": "forest path sunlight"},
+        {"text": "Stay calm, stay focused, and conquer your day.", "visual_keyword": "man standing looking at horizon"}
+      ]
+    },
+    {
+      "title": "The Danger of Procrastination ⏳ | Seneca",
+      "description": "Stop wasting your time. Seneca's powerful stoic advice. #stoic #seneca #quotes #motivation #shorts",
+      "tags": ["stoic", "seneca", "quotes", "motivation", "shorts"],
+      "segments": [
+        {"text": "We are not given a short life, but we make it short by wasting it.", "visual_keyword": "hourglass sand flowing time"},
+        {"text": "We are busy doing nothing, procrastination is the thief of life.", "visual_keyword": "clock ticking wall focus"},
+        {"text": "Begin at once to live, and count each separate day as a separate life.", "visual_keyword": "sunrise mountain peak forest"},
+        {"text": "Do not delay your greatness. The time to act is now.", "visual_keyword": "man running athlete track"}
+      ]
+    },
+    {
+      "title": "Control what you can, let go of the rest 🍃 | Epictetus",
+      "description": "The dichotomy of control explained by Epictetus. #philosophy #quotes #stoic #motivation #shorts",
+      "tags": ["philosophy", "quotes", "stoic", "motivation", "shorts"],
+      "segments": [
+        {"text": "There is only one way to happiness, and that is to cease worrying about things which are beyond our power.", "visual_keyword": "flowing river rocks green forest"},
+        {"text": "Some things are in our control, while others are not.", "visual_keyword": "hands holding sand wind"},
+        {"text": "Focus your energy solely on your own actions, choices, and reactions.", "visual_keyword": "target archery arrow hit center"},
+        {"text": "Let go of external circumstances, and you will find true freedom.", "visual_keyword": "birds flying sky clouds"}
+      ]
+    },
+    {
+      "title": "How to Deal with Difficult People 🤝 | Marcus Aurelius",
+      "description": "Stoic guide on handling negative people. #stoic #marcusaurelius #quotes #wisdom #shorts",
+      "tags": ["stoic", "marcusaurelius", "quotes", "wisdom", "shorts"],
+      "segments": [
+        {"text": "When you wake up in the morning, tell yourself: the people I deal with today will be meddling, ungrateful, and arrogant.", "visual_keyword": "busy city street people walking"},
+        {"text": "They are like this because they cannot distinguish good from evil.", "visual_keyword": "man looking out window rain"},
+        {"text": "But you cannot be harmed by them, nor can you be angry with them.", "visual_keyword": "calm face meditation breeze"},
+        {"text": "We are made for cooperation, like feet, like hands, and like rows of teeth.", "visual_keyword": "teamwork hands stacked circle"}
+      ]
+    },
+    {
+      "title": "We Suffer More in Imagination 💭 | Seneca",
+      "description": "How to stop overthinking and anxiety. #anxiety #overthinking #stoic #quotes #shorts",
+      "tags": ["anxiety", "overthinking", "stoic", "quotes", "shorts"],
+      "segments": [
+        {"text": "We suffer more often in imagination than in reality.", "visual_keyword": "storm dark clouds lightning"},
+        {"text": "Do not let your mind create disasters that have not happened yet.", "visual_keyword": "person thinking head on hand"},
+        {"text": "Most of our fears are shadows that disappear when we shine the light of reason.", "visual_keyword": "flashlight beam dark forest"},
+        {"text": "Stay present, breathe, and deal only with what is in front of you.", "visual_keyword": "calm sea ocean horizon"}
+      ]
+    },
+    {
+      "title": "The Power of Silence 🤫 | Epictetus",
+      "description": "Why listening is more important than talking. #stoic #quotes #communication #wisdom #shorts",
+      "tags": ["stoic", "quotes", "communication", "wisdom", "shorts"],
+      "segments": [
+        {"text": "We have two ears and one mouth so that we can listen twice as much as we speak.", "visual_keyword": "ear listen closeup soundwave"},
+        {"text": "Silence is a source of great strength and self-control.", "visual_keyword": "quiet library books shelf"},
+        {"text": "Let your actions speak for you, not your empty promises.", "visual_keyword": "man carving wood hammer details"},
+        {"text": "Speak only when you have something valuable to say, otherwise, remain silent.", "visual_keyword": "candle flame burning dark"}
+      ]
+    },
+    {
+      "title": "Fire Tests Gold, Adversity Tests Brave Men 🔥 | Seneca",
+      "description": "Embrace challenges to build character. #motivation #quotes #hardwork #stoic #shorts",
+      "tags": ["motivation", "quotes", "hardwork", "stoic", "shorts"],
+      "segments": [
+        {"text": "Difficulties strengthen the mind, as labor does the body.", "visual_keyword": "blacksmith forging iron spark"},
+        {"text": "Without obstacles, we can never know our own strength.", "visual_keyword": "runner uphill steep mountain"},
+        {"text": "Consider every challenge as a training ground for your soul.", "visual_keyword": "boxing gloves training punchbag"},
+        {"text": "Do not pray for an easy life, pray for the strength to endure a difficult one.", "visual_keyword": "man standing rain looking up"}
+      ]
+    },
+    {
+      "title": "The Best Revenge is to Not Be Like Them 🦅 | Marcus Aurelius",
+      "description": "Rise above insults and toxicity. #marcusaurelius #quotes #stoic #selfimprovement #shorts",
+      "tags": ["marcusaurelius", "quotes", "stoic", "selfimprovement", "shorts"],
+      "segments": [
+        {"text": "The best revenge is to not be like the one who performed the injury.", "visual_keyword": "eagle soaring sky mountains"},
+        {"text": "When people insult you or treat you poorly, do not descend to their level.", "visual_keyword": "calm monk temple statue"},
+        {"text": "Keep your integrity, keep your peace, and continue doing good.", "visual_keyword": "pathway sun rays trees"},
+        {"text": "Your character is your shield; let no one take it from you.", "visual_keyword": "shield steel metal texture"}
+      ]
+    }
+  ],
+  "tech_news": [
+    {
+      "title": "The future of AI is here! 🤖",
+      "description": "How AI is changing the world today. Subscribe for daily tech updates! #ai #technology #future #tech #shorts",
+      "tags": ["ai", "technology", "future", "tech", "shorts"],
+      "segments": [
+        {"text": "Artificial Intelligence is evolving faster than ever before.", "visual_keyword": "robotics cyber tech network"},
+        {"text": "From writing code to generating photorealistic videos in seconds.", "visual_keyword": "computer screen coding graphics"},
+        {"text": "It is redefining how we work, play, and communicate.", "visual_keyword": "smart city neon light"},
+        {"text": "What do you think the future looks like with AI? Let us know below!", "visual_keyword": "hologram technology hands"}
+      ]
+    },
+    {
+      "title": "Quantum Computing Explained in 30 Seconds 🌌",
+      "description": "The supercomputers of the future are almost here. #quantum #physics #supercomputer #technology #shorts",
+      "tags": ["quantum", "physics", "supercomputer", "technology", "shorts"],
+      "segments": [
+        {"text": "Standard computers use bits of zeroes and ones, but quantum computers are different.", "visual_keyword": "computer circuit board cyan"},
+        {"text": "They use quantum bits, or qubits, which can exist in multiple states at once.", "visual_keyword": "abstract atomic particles physics"},
+        {"text": "This lets them solve complex equations in seconds that would take standard computers thousands of years.", "visual_keyword": "glowing server racks room tech"},
+        {"text": "From curing diseases to breaking codes, quantum computing will change everything.", "visual_keyword": "medical research DNA model"}
+      ]
+    },
+    {
+      "title": "The Rise of Humanoid Robots 🤖",
+      "description": "Robots are stepping out of sci-fi and into our lives. #robots #robotics #future #scifi #shorts",
+      "tags": ["robots", "robotics", "future", "scifi", "shorts"],
+      "segments": [
+        {"text": "Humanoid robots are quickly becoming a reality in our world.", "visual_keyword": "humanoid robot walking lab"},
+        {"text": "Companies like Boston Dynamics and Tesla are building robots to perform human tasks.", "visual_keyword": "robotic hand movement mechanical"},
+        {"text": "They can lift heavy objects, navigate warehouses, and even fold laundry.", "visual_keyword": "automated factory arm assembly"},
+        {"text": "Soon, they might be helping us around the house and in our offices.", "visual_keyword": "robot shaking hands human"}
+      ]
+    },
+    {
+      "title": "Smart Glasses: The Death of the Smartphone? 👓",
+      "description": "Will AR glasses replace our phones? #ar #vr #smartglasses #wearables #tech #shorts",
+      "tags": ["ar", "vr", "smartglasses", "wearables", "tech", "shorts"],
+      "segments": [
+        {"text": "Are we ready to throw away our smartphones for smart glasses?", "visual_keyword": "person wearing futuristic glasses"},
+        {"text": "Augmented Reality glasses overlay digital screens directly onto our field of vision.", "visual_keyword": "holographic display virtual map"},
+        {"text": "They let you view maps, read texts, and translate signs in real-time.", "visual_keyword": "street view directions digital"},
+        {"text": "In a few years, looking down at a screen might seem completely ancient.", "visual_keyword": "man smiling looking forward"}
+      ]
+    },
+    {
+      "title": "Green Hydrogen: The Clean Fuel of Tomorrow 💧",
+      "description": "Could hydrogen power our planes and trucks without pollution? #cleanenergy #hydrogen #climatechange #tech #shorts",
+      "tags": ["cleanenergy", "hydrogen", "climatechange", "tech", "shorts"],
+      "segments": [
+        {"text": "Planes and heavy trucks are hard to power with batteries, but there is an alternative.", "visual_keyword": "airplane flying clouds jet"},
+        {"text": "Green hydrogen is created by splitting water molecules using renewable energy.", "visual_keyword": "water splitting lab electrolysis"},
+        {"text": "When burned, it produces absolutely zero emissions, only pure water vapor.", "visual_keyword": "clean water splashing nature"},
+        {"text": "This could be the key to decarbonizing heavy transport and saving the planet.", "visual_keyword": "wind turbine solar panels field"}
+      ]
+    },
+    {
+      "title": "SpaceX Starship: Next Stop, Mars! 🚀",
+      "description": "The largest rocket ever built is paving the way to Mars. #spacex #starship #mars #space #shorts",
+      "tags": ["spacex", "starship", "mars", "space", "shorts"],
+      "segments": [
+        {"text": "SpaceX's Starship is the largest and most powerful rocket ever built.", "visual_keyword": "space rocket launch pad"},
+        {"text": "Standing nearly four hundred feet tall, it is designed to be fully reusable.", "visual_keyword": "rocket takeoff fire smoke"},
+        {"text": "Elon Musk's goal is to use Starship to build a self-sustaining city on Mars.", "visual_keyword": "mars planet surface orbit"},
+        {"text": "Could humanity become a multiplanetary species in our lifetime? We'll see.", "visual_keyword": "astronaut standing on mars"}
+      ]
+    },
+    {
+      "title": "CRISPR: Editing the Code of Life 🧬",
+      "description": "How gene editing could cure all diseases. #crispr #geneediting #science #medicine #shorts",
+      "tags": ["crispr", "geneediting", "science", "medicine", "shorts"],
+      "segments": [
+        {"text": "What if we could edit human genes as easily as correcting typos in a document?", "visual_keyword": "scientific lab microscope researcher"},
+        {"text": "CRISPR gene editing technology allows scientists to cut and paste DNA sequences.", "visual_keyword": "dna helix animation science"},
+        {"text": "It has the potential to cure genetic blindness, cancer, and hereditary diseases.", "visual_keyword": "happy patient doctor hospital"},
+        {"text": "While it raises ethical questions, it is a massive leap forward for medicine.", "visual_keyword": "glowing cells laboratory petri"}
+      ]
+    },
+    {
+      "title": "Solid State Batteries: The EV Revolution 🔋",
+      "description": "The breakthrough that will double electric car range. #ev #battery #electriccars #tech #shorts",
+      "tags": ["ev", "battery", "electriccars", "tech", "shorts"],
+      "segments": [
+        {"text": "Electric vehicles are great, but long charging times and limited range are still issues.", "visual_keyword": "electric car charging station"},
+        {"text": "Solid-state batteries replace liquid electrolytes with solid materials, doubling energy density.", "visual_keyword": "battery cells manufacturing tech"},
+        {"text": "They can charge in under ten minutes and are much safer than lithium-ion batteries.", "visual_keyword": "clock fast forward charger"},
+        {"text": "Major car companies are racing to bring this technology to the market soon.", "visual_keyword": "futuristic electric car road"}
+      ]
+    }
+  ],
+  "history_mysteries": [
+    {
+      "title": "The Mystery of the Bermuda Triangle 🚢",
+      "description": "What is really going on in the Bermuda Triangle? #history #mystery #ocean #shorts",
+      "tags": ["history", "mystery", "ocean", "shorts"],
+      "segments": [
+        {"text": "For decades, ships and planes have vanished in the Bermuda Triangle.", "visual_keyword": "ship ocean storm dark"},
+        {"text": "Some blame compass variations, others talk of rogue waves.", "visual_keyword": "stormy sea lightning ocean"},
+        {"text": "Yet scientists explain most incidents by simple methane gas explosions.", "visual_keyword": "underwater bubbles sea deep"},
+        {"text": "Is it natural, or is there something more? You decide.", "visual_keyword": "radar screen navigation"}
+      ]
+    },
+    {
+      "title": "The Lost Colony of Roanoke 🌲",
+      "description": "What happened to the colony that vanished without a trace? #mystery #history #roanoke #lostcolony #shorts",
+      "tags": ["mystery", "history", "roanoke", "lostcolony", "shorts"],
+      "segments": [
+        {"text": "In fifteen eighty-seven, over one hundred English settlers landed on Roanoke Island.", "visual_keyword": "wooden colony settlement forest"},
+        {"text": "Three years later, a supply ship returned, but the entire colony was gone.", "visual_keyword": "sailing ship shore forest"},
+        {"text": "The only clue left behind was the word Croatoan carved into a wooden post.", "visual_keyword": "wood carving closeup letters"},
+        {"text": "No bodies, no signs of struggle, just total silence. Where did they go?", "visual_keyword": "foggy dark forest paths"}
+      ]
+    },
+    {
+      "title": "Did Atlantis Actually Exist? 🏛️",
+      "description": "The truth behind Plato's lost city. #atlantis #history #mystery #ocean #shorts",
+      "tags": ["atlantis", "history", "mystery", "ocean", "shorts"],
+      "segments": [
+        {"text": "The legendary city of Atlantis was first described by Plato as a superpower.", "visual_keyword": "greek temple marble columns ruins"},
+        {"text": "According to the story, it sank into the ocean in a single day and night.", "visual_keyword": "underwater ruins city sunken"},
+        {"text": "Some believe it was a myth, others search for it near Gibraltar or the Sahara.", "visual_keyword": "desert sand dunes structures"},
+        {"text": "Was Atlantis a real historical empire, or just a philosophical fable?", "visual_keyword": "old map exploration scroll"}
+      ]
+    },
+    {
+      "title": "The Unbreakable Voynich Manuscript 📜",
+      "description": "The medieval book that no one can read. #mystery #voynich #history #codes #shorts",
+      "tags": ["mystery", "voynich", "history", "codes", "shorts"],
+      "segments": [
+        {"text": "The Voynich Manuscript is a medieval book written in an unknown language.", "visual_keyword": "ancient manuscript pages close"},
+        {"text": "For hundreds of years, the world's best codebreakers have tried to decipher it, but failed.", "visual_keyword": "cryptography hacking code screen"},
+        {"text": "It is filled with bizarre drawings of plants that don't exist on Earth, and strange star charts.", "visual_keyword": "botanical drawings stars vintage"},
+        {"text": "Is it a complex hoax, an ancient science book, or an alien message?", "visual_keyword": "old paper letters macro"}
+      ]
+    },
+    {
+      "title": "How Were the Pyramids Really Built? 📐",
+      "description": "The engineering mystery of the ancient world. #pyramids #giza #egypt #history #engineering #shorts",
+      "tags": ["pyramids", "giza", "egypt", "history", "engineering", "shorts"],
+      "segments": [
+        {"text": "The Great Pyramid of Giza was built using over two million stone blocks.", "visual_keyword": "giza pyramids desert sun"},
+        {"text": "Each block weighs between two and fifteen tons, fitted together with extreme precision.", "visual_keyword": "giant stone block pyramid close"},
+        {"text": "How did an ancient civilization align it perfectly with true north without modern compasses?", "visual_keyword": "night sky stars rotation northstar"},
+        {"text": "Ramps, levers, or lost technologies? The debate continues.", "visual_keyword": "egyptian hieroglyphs wall art"}
+      ]
+    },
+    {
+      "title": "The Mystery of Stonehenge 🪨",
+      "description": "Why did prehistoric humans build this monument? #stonehenge #history #prehistoric #mystery #shorts",
+      "tags": ["stonehenge", "history", "prehistoric", "mystery", "shorts"],
+      "segments": [
+        {"text": "Stonehenge was built thousands of years ago, using giant stones weighing up to twenty-five tons.", "visual_keyword": "stonehenge aerial view green field"},
+        {"text": "Some of these stones were transported from over one hundred and forty miles away.", "visual_keyword": "prehistoric forest river mist"},
+        {"text": "How did prehistoric people move these massive rocks without wheels?", "visual_keyword": "wood log roller rolling"},
+        {"text": "And was it a burial site, an astronomical calendar, or a healing temple?", "visual_keyword": "sunset orange sky stonehenge"}
+      ]
+    },
+    {
+      "title": "The Ghost Ship: Mary Celeste 🌊",
+      "description": "The crew disappeared without a single sign of struggle. #maryceleste #ghostship #ocean #mystery #shorts",
+      "tags": ["maryceleste", "ghostship", "ocean", "mystery", "shorts"],
+      "segments": [
+        {"text": "In eighteen seventy-two, the merchant ship Mary Celeste was found drifting in the Atlantic.", "visual_keyword": "old wooden ship sailing calm ocean"},
+        {"text": "The sails were up, the cargo was untouched, and there was plenty of food.", "visual_keyword": "wooden deck ship ropes sails"},
+        {"text": "But the captain and the entire crew were completely missing, leaving everything behind.", "visual_keyword": "empty cabin table compass cup"},
+        {"text": "No signs of struggle, no storm damage, just vanished. What happened to them?", "visual_keyword": "foggy open ocean horizon"}
+      ]
+    },
+    {
+      "title": "The Antikythera Mechanism ⚙️",
+      "description": "A 2,000-year-old computer found underwater. #history #technology #computer #mystery #shorts",
+      "tags": ["history", "technology", "computer", "mystery", "shorts"],
+      "segments": [
+        {"text": "In nineteen hundred, divers found a rusted bronze device in an ancient shipwreck.", "visual_keyword": "underwater shipwreck scuba diver"},
+        {"text": "It turned out to be the Antikythera Mechanism, a two-thousand-year-old analog computer.",
+          "visual_keyword": "antique gears brass mechanical close"},
+        {"text": "It could predict eclipses, track the movement of stars, and calculate Olympic Games schedules.", "visual_keyword": "astronomy star chart night"},
+        {"text": "Nothing this complex was built again for another thousand years. Who created it?", "visual_keyword": "greece ruins temple ocean"}
+      ]
+    }
+  ],
+  "sports": [
+    {
+      "title": "3 Insane Sports Records That Will NEVER Be Broken! 🏆",
+      "description": "These records are practically set in stone. Subscribe for daily sports stats! #sports #records #facts #football #basketball #shorts",
+      "tags": ["sports", "records", "facts", "football", "basketball", "shorts"],
+      "segments": [
+        {"text": "Some sports records are so crazy, they might never be broken.", "visual_keyword": "stadium stadium lights crowd"},
+        {"text": "First, Wilt Chamberlain scoring one hundred points in a single NBA game in 1962.", "visual_keyword": "basketball hoop net court"},
+        {"text": "Second, Wayne Gretzky's two thousand eight hundred and fifty-seven career NHL points.", "visual_keyword": "ice hockey player puck"},
+        {"text": "Lastly, Cal Ripken Jr. playing in two thousand six hundred and thirty-two consecutive baseball games.", "visual_keyword": "baseball hitter swing stadium"}
+      ]
+    },
+    {
+      "title": "The Fastest Man in History: Usain Bolt ⚡",
+      "description": "The day Bolt ran 9.58 seconds in the 100m. #usainbolt #sports #running #olympics #shorts",
+      "tags": ["usainbolt", "sports", "running", "olympics", "shorts"],
+      "segments": [
+        {"text": "In two thousand nine, Usain Bolt did the impossible at the Berlin World Championships.", "visual_keyword": "running track athletics stadium"},
+        {"text": "He ran the one hundred meter sprint in a mind-blowing nine point five eight seconds.", "visual_keyword": "sprinter running fast motion"},
+        {"text": "Reaching a peak speed of nearly twenty-eight miles per hour, he dominated the field.", "visual_keyword": "slow motion runner finish line"},
+        {"text": "Over a decade later, his record remains completely untouched. Who can beat him?", "visual_keyword": "usainbolt lightning pose celebration"}
+      ]
+    },
+    {
+      "title": "Michael Phelps: The Olympic Machine 🏊‍♂️",
+      "description": "The most decorated Olympian of all time. #swimming #olympics #sports #records #shorts",
+      "tags": ["swimming", "olympics", "sports", "records", "shorts"],
+      "segments": [
+        {"text": "Michael Phelps has won more Olympic gold medals than most countries in history.", "visual_keyword": "swimming pool lane water"},
+        {"text": "With twenty-eight medals in total, twenty-three of them are gold.", "visual_keyword": "olympic gold medals collection close"},
+        {"text": "During his peak, he consumed twelve thousand calories a day just to fuel his training.", "visual_keyword": "swimmer butterfly stroke close"},
+        {"text": "His physical build and dedication made him the greatest swimmer to ever live.", "visual_keyword": "swimmer celebrating victory pool"}
+      ]
+    },
+    {
+      "title": "The Greatest Underdog Story in Sports 🦊",
+      "description": "When Leicester City won the Premier League against 5000-to-1 odds. #football #soccer #underdog #leicestercity #sports #shorts",
+      "tags": ["football", "soccer", "underdog", "leicestercity", "sports", "shorts"],
+      "segments": [
+        {"text": "In two thousand fifteen, Leicester City was almost relegated from the English Premier League.", "visual_keyword": "soccer stadium crowd cheering"},
+        {"text": "The next season, bookies gave them five thousand to one odds to win the championship.", "visual_keyword": "soccer ball hitting net goals"},
+        {"text": "But through incredible teamwork and heart, they pulled off the impossible and won the league.", "visual_keyword": "football players celebrating trophy"},
+        {"text": "It remains the most legendary underdog triumph in the history of professional sports.", "visual_keyword": "fans celebrating street flags"}
+      ]
+    },
+    {
+      "title": "Pele: The King of Football 👑",
+      "description": "Remembering the legend who won 3 World Cups. #pele #football #soccer #worldcup #sports #shorts",
+      "tags": ["pele", "football", "soccer", "worldcup", "sports", "shorts"],
+      "segments": [
+        {"text": "Pele is widely regarded as the most iconic football player of all time.", "visual_keyword": "vintage soccer ball leather close"},
+        {"text": "He is the only player in history to win three FIFA World Cup trophies.", "visual_keyword": "brazil flag soccer stadium"},
+        {"text": "Winning his first World Cup at just seventeen years old, he shocked the world.", "visual_keyword": "soccer kick aerial action"},
+        {"text": "Scoring over twelve hundred goals in his career, he will always be the King.", "visual_keyword": "football player silhouette sunset"}
+      ]
+    },
+    {
+      "title": "Serena Williams: Tennis Dominance 🎾",
+      "description": "How Serena became the queen of the court. #tennis #serenawilliams #sports #motivation #shorts",
+      "tags": ["tennis", "serenawilliams", "sports", "motivation", "shorts"],
+      "segments": [
+        {"text": "Serena Williams redefined tennis with her power, speed, and mental toughness.", "visual_keyword": "tennis court green lines net"},
+        {"text": "She has won twenty-three Grand Slam singles titles in the Open Era.", "visual_keyword": "tennis racket hitting ball serve"},
+        {"text": "She even won the Australian Open in two thousand seventeen while pregnant!", "visual_keyword": "tennis player fist pump passion"},
+        {"text": "Her legacy as one of the greatest athletes of all time is forever secure.", "visual_keyword": "woman athlete training courts"}
+      ]
+    },
+    {
+      "title": "Rumble in the Jungle: Ali vs Foreman 🥊",
+      "description": "The boxing match that defined Muhammad Ali's legacy. #boxing #ali #sports #history #shorts",
+      "tags": ["boxing", "ali", "sports", "history", "shorts"],
+      "segments": [
+        {"text": "In nineteen seventy-four, Muhammad Ali faced the undefeated George Foreman in Zaire.", "visual_keyword": "boxing ring ropes dark lights"},
+        {"text": "Foreman was younger, stronger, and heavily favored to win the bout.", "visual_keyword": "boxer hitting heavy sandbag speed"},
+        {"text": "Ali used a genius rope-a-dope strategy, letting Foreman tire himself out.", "visual_keyword": "boxing gloves punch dodge close"},
+        {"text": "In the eighth round, Ali landed a historic combination, knockout victory, and reclaimed his crown.", "visual_keyword": "referee counting boxer knocked down"}
+      ]
+    },
+    {
+      "title": "The Miracle on Ice: USA vs USSR 🏒",
+      "description": "The hockey game that shook the world. #hockey #sports #history #miracleonice #shorts",
+      "tags": ["hockey", "sports", "history", "miracleonice", "shorts"],
+      "segments": [
+        {"text": "During the nineteen eighty Winter Olympics, the Soviet ice hockey team seemed unbeatable.", "visual_keyword": "ice hockey skating rink rink"},
+        {"text": "They were composed of seasoned professionals and had dominated for decades.", "visual_keyword": "hockey player shooting puck close"},
+        {"text": "The US team was made of young college players, who met just months before.", "visual_keyword": "hockey players huddle team"},
+        {"text": "Against all odds, the Americans won four to three in what is called the Miracle on Ice.", "visual_keyword": "crowd celebrating waving flag american"}
+      ]
+    }
+  ],
+  "trending": [
+    {
+      "title": "Why Everyone is Talking About Nuclear Fusion ⚛️",
+      "description": "Is this the clean energy source of the future? Subscribe for daily trending tech! #physics #fusion #energy #future #shorts",
+      "tags": ["physics", "fusion", "energy", "future", "shorts"],
+      "segments": [
+        {"text": "Nuclear fusion is currently the hottest topic in science.", "visual_keyword": "nuclear reactor technology science plasma"},
+        {"text": "Scientists have achieved net energy gain, recreating the power of the Sun.", "visual_keyword": "sun solar flare cosmos"},
+        {"text": "Unlike standard nuclear reactors, fusion produces zero radioactive waste.", "visual_keyword": "clean energy wind turbine solar"},
+        {"text": "If commercialized, it could provide limitless clean power for everyone.", "visual_keyword": "modern green city aerial"}
+      ]
+    },
+    {
+      "title": "The Rise of Brain-Computer Interfaces 🧠",
+      "description": "How Neuralink lets people control computers with their minds. #neuroscience #neuralink #tech #future #shorts",
+      "tags": ["neuroscience", "neuralink", "tech", "future", "shorts"],
+      "segments": [
+        {"text": "Brain-computer interfaces are transitioning from science fiction to reality.", "visual_keyword": "cyber brain chip circuit digital"},
+        {"text": "Devices like Elon Musk's Neuralink read brain signals through tiny electrodes.", "visual_keyword": "microchip technology zoom macro"},
+        {"text": "Recently, patients have used their thoughts to play chess and control computers.", "visual_keyword": "man looking at screen focus"},
+        {"text": "This technology could restore mobility and revolutionize communication forever.", "visual_keyword": "hand robot interface control"}
+      ]
+    },
+    {
+      "title": "Will We Live on Mars by 2050? 🚀",
+      "description": "How scientists plan to colonize the red planet. #mars #space #exploration #future #shorts",
+      "tags": ["mars", "space", "exploration", "future", "shorts"],
+      "segments": [
+        {"text": "Colonizing Mars is one of the most ambitious goals in human history.", "visual_keyword": "mars planet space orbit"},
+        {"text": "SpaceX is actively developing rockets designed to carry humans to the red planet.", "visual_keyword": "spacecraft flying mars atmosphere"},
+        {"text": "The plan includes building pressurized domes, greenhouse farms, and solar power plants.", "visual_keyword": "dome city surface mars"},
+        {"text": "If successful, the first Martian cities could rise within our lifetime.", "visual_keyword": "astronaut walking rover desert"}
+      ]
+    },
+    {
+      "title": "Deepfakes: The Death of Truth? 🎭",
+      "description": "How AI-generated video and audio is redefining reality. #deepfake #ai #future #cybersecurity #shorts",
+      "tags": ["deepfake", "ai", "future", "cybersecurity", "shorts"],
+      "segments": [
+        {"text": "AI technology has made it possible to create highly realistic fake videos and voices.", "visual_keyword": "digital face scan lines biometric"},
+        {"text": "These deepfakes can make public figures appear to say things they never did.", "visual_keyword": "television news report anchor glitch"},
+        {"text": "As the technology improves, distinguishing real media from fake becomes harder.", "visual_keyword": "computer screen face overlay mesh"},
+        {"text": "This raises serious concerns about privacy, security, and the future of truth.", "visual_keyword": "server locks security shield digital"}
+      ]
+    },
+    {
+      "title": "Is Web3 the Future of the Internet? 🌐",
+      "description": "Understanding blockchain, smart contracts, and Web3. #web3 #blockchain #crypto #tech #shorts",
+      "tags": ["web3", "blockchain", "crypto", "tech", "shorts"],
+      "segments": [
+        {"text": "Web three is the next phase of the internet, built on blockchain technology.", "visual_keyword": "abstract node connections cyber block"},
+        {"text": "Unlike Web two, which is owned by big tech, Web three aims to be decentralized.", "visual_keyword": "datacenter server blue lights network"},
+        {"text": "Users will own their data, digital assets, and identities through cryptography.", "visual_keyword": "virtual wallet key digital security"},
+        {"text": "While still in its early stages, it could reshape the digital economy.", "visual_keyword": "glowing code screen abstract data"}
+      ]
+    },
+    {
+      "title": "Vertical Farming: Feeding Cities from Inside 🥬",
+      "description": "How indoor vertical farming uses 95% less water. #verticalfarming #agriculture #cleanenergy #nature #shorts",
+      "tags": ["verticalfarming", "agriculture", "cleanenergy", "nature", "shorts"],
+      "segments": [
+        {"text": "Traditional farming requires massive land and water, but there is a smarter way.", "visual_keyword": "dry cracked soil desert sun"},
+        {"text": "Vertical farming grows crops in stacked layers indoors, under controlled LEDs.", "visual_keyword": "indoor farm purple led lights crops"},
+        {"text": "It uses up to ninety-five percent less water and requires zero pesticides.", "visual_keyword": "water drops fresh green leaves close"},
+        {"text": "This allows cities to grow fresh food locally all year round.", "visual_keyword": "urban skyline green buildings garden"}
+      ]
+    },
+    {
+      "title": "Lab-Grown Meat: Real Meat Without Harm 🥩",
+      "description": "The science behind cultivated cells. #labgrownmeat #climatechange #science #food #shorts",
+      "tags": ["labgrownmeat", "climatechange", "science", "food", "shorts"],
+      "segments": [
+        {"text": "Cultivated meat is real animal meat grown directly from animal cells.", "visual_keyword": "laboratory researcher petri dish cells"},
+        {"text": "It doesn't require raising or slaughtering animals, making it ethical.", "visual_keyword": "cows grass farm sunny day"},
+        {"text": "It also produces significantly less greenhouse gas emissions than traditional ranching.", "visual_keyword": "green field clean skies windturbine"},
+        {"text": "With approvals growing, lab-grown meat could soon be in your local market.", "visual_keyword": "chef cooking steak hot pan"}
+      ]
+    },
+    {
+      "title": "The Rise of Smart Cities 🏙️",
+      "description": "How IoT and 5G are transforming urban life. #smartcity #iot #future #technology #shorts",
+      "tags": ["smartcity", "iot", "future", "technology", "shorts"],
+      "segments": [
+        {"text": "Smart cities are using connected technology to make urban life more efficient.", "visual_keyword": "modern city street time lapse"},
+        {"text": "Sensors and Internet of Things devices monitor traffic, air quality, and power grids.", "visual_keyword": "smart traffic light camera sensor"},
+        {"text": "Self-optimizing grids reduce energy waste, while smart transit cuts commute times.", "visual_keyword": "electric high speed train city"},
+        {"text": "The future of living is digital, clean, and highly connected.", "visual_keyword": "green smart city aerial glow"}
+      ]
+    }
+  ]
+}

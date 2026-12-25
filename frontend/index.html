@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YoutubeAutoAgent - YouTube Automation Dashboard</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-bg-decor decor-1"></div>
+    <div class="glass-bg-decor decor-2"></div>
+    <div class="glass-bg-decor decor-3"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="brand">
+                <span class="logo-icon">🎬</span>
+                <div class="logo-text">
+                    <h1>YoutubeAutoAgent</h1>
+                    <p>AI-Powered Daily Video Generation & Upload</p>
+                </div>
+            </div>
+            <div class="header-controls">
+                <div class="agent-power-control">
+                    <span class="power-label">Daily Auto-Pilot:</span>
+                    <button id="agent-power-btn" class="power-btn btn-off" type="button">
+                        <span class="power-icon">⏻</span>
+                        <span id="power-btn-text">OFF</span>
+                    </button>
+                </div>
+                <div class="system-status">
+                    <div class="status-indicator" id="status-glow"></div>
+                    <span id="status-text">Checking agent status...</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Dashboard Grid -->
+        <main class="dashboard-grid">
+                      <!-- Left Panel: Configuration & Instructions -->
+            <div class="left-panels-col">
+                
+                <!-- Setup Guide Accordion -->
+                <section class="card tutorial-card">
+                    <h2 class="card-title" onclick="toggleTutorial()" style="cursor: pointer; justify-content: space-between;">
+                        <span>📚 YouTube API Setup Guide</span>
+                        <span id="tutorial-chevron" style="font-size: 0.85rem;">▼</span>
+                    </h2>
+                    <div id="tutorial-content" class="tutorial-content">
+                        <ol class="step-list">
+                            <li>
+                                <strong>Create a Google Cloud Project:</strong>
+                                <p>Go to the <a href="https://console.cloud.google.com/" target="_blank" class="text-link">Google Cloud Console</a>, click "Select a project" at the top, and create a new project.</p>
+                            </li>
+                            <li>
+                                <strong>Enable YouTube API:</strong>
+                                <p>In the sidebar, search for <strong>APIs & Services > Library</strong>. Search for "YouTube Data API v3" and click <strong>Enable</strong>.</p>
+                            </li>
+                            <li>
+                                <strong>Configure OAuth Consent Screen:</strong>
+                                <p>Go to <strong>OAuth consent screen</strong> in the sidebar. Choose <strong>User Type: External</strong>. Set any App Name. In <strong>Test Users</strong>, add your YouTube channel's Gmail address.</p>
+                            </li>
+                            <li>
+                                <strong>Create Credentials:</strong>
+                                <p>Go to <strong>Credentials > Create Credentials > OAuth client ID</strong>. Select **Application type: Desktop App** and click create.</p>
+                            </li>
+                            <li>
+                                <strong>Download & Upload:</strong>
+                                <p>Click the download icon (JSON format) next to your newly created Client ID. Upload it below!</p>
+                            </li>
+                        </ol>
+                    </div>
+                </section>
+
+                <!-- AI Style Cloning & Agent Training Card -->
+                <section class="card style-card">
+                    <h2 class="card-title"><span>🎯</span> AI Style Cloning & Agent Training</h2>
+                    <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 1rem;">
+                        Paste any reference YouTube Short URL or transcript text. The agent will analyze its hook formula, pacing, tone, and visual aesthetic, then train itself to reproduce videos in that exact style!
+                    </p>
+                    <div class="form-group">
+                        <label for="reference-url-input">Reference Video URL / Script Transcript</label>
+                        <div style="display: flex; gap: 0.5rem;">
+                            <input type="text" id="reference-url-input" placeholder="e.g. https://youtube.com/shorts/khh0zsn_Mlk" value="https://youtube.com/shorts/khh0zsn_Mlk" style="flex: 1;">
+                            <button type="button" id="analyze-style-btn" class="btn btn-secondary" style="white-space: nowrap;">
+                                <span>🧠</span> Train Agent
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="style-blueprint-container" style="display: none; background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 1rem; margin-top: 1rem;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                            <h4 id="blueprint-name" style="color: #38bdf8; font-weight: 700; margin: 0; font-size: 0.95rem;">Style Blueprint</h4>
+                            <span class="badge" id="blueprint-status" style="background: rgba(34, 197, 94, 0.2); color: #4ade80; border: 1px solid #22c55e; padding: 2px 8px; border-radius: 12px; font-size: 0.75rem;">Active Agent Style</span>
+                        </div>
+                        <div style="font-size: 0.82rem; line-height: 1.5; color: #cbd5e1;">
+                            <p style="margin-bottom: 0.4rem;"><strong>🎣 Hook Formula:</strong> <span id="blueprint-hook"></span></p>
+                            <p style="margin-bottom: 0.4rem;"><strong>📖 Storytelling Arc:</strong> <span id="blueprint-arc"></span></p>
+                            <p style="margin-bottom: 0.4rem;"><strong>🎭 Tone & Delivery:</strong> <span id="blueprint-tone"></span></p>
+                            <p style="margin-bottom: 0.4rem;"><strong>🎬 Visual Aesthetic:</strong> <span id="blueprint-visuals"></span></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="card config-card">
+                    <h2 class="card-title"><span>⚙️</span> Control Center</h2>
+                    
+                    <form id="settings-form">
+                        <div class="form-group">
+                            <label for="gemini_api_key">Gemini AI API Key</label>
+                            <input type="password" id="gemini_api_key" placeholder="Enter Gemini API Key" autocomplete="new-password">
+                            <small class="form-help">Used to write scripts & descriptions. Free to get.</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="openai_api_key">OpenAI API Key</label>
+                            <input type="password" id="openai_api_key" placeholder="Enter OpenAI API Key" autocomplete="new-password">
+                            <small class="form-help">Used for ChatGPT (gpt-4o-mini). (Optional)</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="claude_api_key">Claude API Key (Anthropic)</label>
+                            <input type="password" id="claude_api_key" placeholder="Enter Claude API Key" autocomplete="new-password">
+                            <small class="form-help">Used for Anthropic (claude-3-5-sonnet). (Optional)</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pexels_api_key">Pexels Stock API Key</label>
+                            <input type="password" id="pexels_api_key" placeholder="Enter Pexels API Key" autocomplete="new-password">
+                            <small class="form-help">Used to download background stock videos. (Optional)</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="elevenlabs_api_key">ElevenLabs API Key</label>
+                            <input type="password" id="elevenlabs_api_key" placeholder="Enter ElevenLabs API Key" autocomplete="new-password">
+                            <small class="form-help">Used for hyper-realistic human voice overs. (Optional)</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Content Niches (Cycling Rotation)</label>
+                            <div class="checkbox-grid">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="niche" value="psychology_secrets" checked>
+                                    🧠 Psychology Secrets
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="niche" value="unbelievable_realities" checked>
+                                    📜 Unbelievable Realities
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="niche" value="cosmic_mysteries" checked>
+                                    🌌 Cosmic Mysteries
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="niche" value="stoic_quotes" checked>
+                                    🧘‍♂️ Stoic Quotes
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="niche" value="trending" checked>
+                                    🔥 Trending Topics
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="niche" value="satisfaction" checked>
+                                    😌 Satisfaction / ASMR
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="selected_voice">Voice Narration</label>
+                                <select id="selected_voice">
+                                    <optgroup label="── Free Standard (Edge) ──">
+                                        <option value="en-US-GuyNeural">Male (US Guy)</option>
+                                        <option value="en-US-AriaNeural">Female (US Aria)</option>
+                                        <option value="en-GB-RyanNeural">Male (UK Ryan)</option>
+                                        <option value="en-GB-SoniaNeural">Female (UK Sonia)</option>
+                                        <option value="en-IN-PrabhatNeural">Male (India Prabhat)</option>
+                                        <option value="en-IN-NeerjaNeural">Female (India Neerja)</option>
+                                    </optgroup>
+                                    <optgroup label="── Free Telugu (Edge) ──">
+                                        <option value="te-IN-MohanNeural">Male (Telugu Mohan) 🇮🇳</option>
+                                        <option value="te-IN-ShrutiNeural">Female (Telugu Shruti) 🇮🇳</option>
+                                    </optgroup>
+                                    <optgroup label="── Premium Human-Like (OpenAI API Key Req.) ──">
+                                        <option value="openai:onyx">OpenAI Onyx (Deep Male) 👤🔥</option>
+                                        <option value="openai:alloy">OpenAI Alloy (Unisex) 👤</option>
+                                        <option value="openai:nova">OpenAI Nova (Bright Female) 👤🔥</option>
+                                        <option value="openai:shimmer">OpenAI Shimmer (Female) 👤</option>
+                                    </optgroup>
+                                    <optgroup label="── Hyper-Realistic (ElevenLabs Key Req.) ──">
+                                        <option value="elevenlabs:pNInz6obpgq5paNs9Wky">ElevenLabs Adam (Deep Male) 🗣️👑</option>
+                                        <option value="elevenlabs:21m00Tcm4TlvDq8ikWAM">ElevenLabs Rachel (Natural Female) 🗣️</option>
+                                        <option value="elevenlabs:ErXwobaYiN019PkySvjV">ElevenLabs Antoni (Energetic Male) 🗣️</option>
+                                        <option value="elevenlabs:LcfcDJNQAac5nj8gcgdu">ElevenLabs Emily (Soft Female) 🗣️</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="video_format">Video Format</label>
+                                <select id="video_format">
+                                    <option value="shorts">Vertical (Shorts / Reels)</option>
+                                    <option value="long">Horizontal (16:9 Longform)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="content_language">🇮🇳 Script Language</label>
+                                <select id="content_language">
+                                    <option value="english">🇺🇸 English (Global Reach)</option>
+                                    <option value="telugu">🇮🇳 Telugu — Tenglish Style (English Letters + Telugu Words)</option>
+                                </select>
+                                <small class="form-help">Tenglish = Telugu meaning written in English letters. Example: "Idi nijamga shocking!" — Subtitles readable, voice speaks naturally. Use India voice above.</small>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="video_duration">Target Video Duration (15 - 60s)</label>
+                                <input type="number" id="video_duration" min="15" max="60" value="45">
+                            </div>
+
+                            <div class="form-group">
+                            <label for="video_source">Background Footage Source</label>
+                            <select id="video_source">
+                                <option value="pexels">Pexels (Stock Videos)</option>
+                                <option value="pexels_image">Pexels Photos (Topic Images) ✅ Recommended</option>
+                                <option value="pollinations">Pexels Photos Fallback (same as above)</option>
+                                <option value="youtube">YouTube (CC Search via yt-dlp)</option>
+                                <option value="python_3d">Python 3D Engine (Animated Cube)</option>
+                                <option value="gradient">Gradient Fallback</option>
+                            </select>
+                        </div>
+                        </div>
+
+                        <label>3 Daily Upload Times</label>
+                        <div class="form-grid-3">
+                            <div class="form-group">
+                                <input type="time" id="daily_time_1" value="09:00">
+                                <span class="time-slot-label">Run 1</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="daily_time_2" value="14:00">
+                                <span class="time-slot-label">Run 2</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="daily_time_3" value="19:00">
+                                <span class="time-slot-label">Run 3</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group toggle-group" style="margin-top: 0.5rem;">
+                            <label class="switch-label">
+                                <input type="checkbox" id="scheduler_active">
+                                <span class="slider"></span>
+                                Enable 3x Daily Auto-Pilot Uploads
+                            </label>
+                        </div>
+
+                        <div class="form-grid">
+                            <button type="submit" class="btn btn-primary" id="save-settings-btn">Save Configurations & Apply Duration</button>
+                            <button type="button" class="btn btn-secondary" id="verify-keys-btn">Verify API Keys</button>
+                        </div>
+                    </form>
+
+                    <!-- YouTube Integration Panel -->
+                    <div class="youtube-auth-panel">
+                        <h3 class="panel-subtitle">YouTube Credentials & Connection</h3>
+                        
+                        <!-- Client secrets direct file uploader -->
+                        <div class="upload-dropzone" id="secrets-dropzone">
+                            <span class="upload-icon">📁</span>
+                            <span class="upload-text">Drag & drop or Click to upload <code style="color:var(--secondary)">client_secret.json</code></span>
+                            <input type="file" id="secrets-file-input" accept=".json" style="display: none;">
+                        </div>
+
+                        <div id="youtube-connection-status" class="auth-status-bar error">
+                            <span class="auth-dot"></span>
+                            <span class="auth-message">YouTube Disconnected</span>
+                        </div>
+                        
+                        <div id="client-secrets-alert" class="secrets-alert" style="display: none;">
+                            <span class="alert-icon">⚠️</span>
+                            <p>OAuth JSON file not uploaded yet. Use the upload zone above.</p>
+                        </div>
+
+                        <button id="auth-youtube-btn" class="btn btn-secondary btn-icon" disabled>
+                            <span class="btn-icon-symbol">🔑</span> Authorize YouTube Channel
+                        </button>
+                    </div>
+                </section>
+            </div>
+
+
+            <!-- Right Panel: Active Console & Execution -->
+            <section class="card runner-card">
+                <h2 class="card-title"><span>🚀</span> Live Agent Monitor</h2>
+
+                <div class="agent-actions">
+                    <div class="manual-run-selector">
+                        <div class="radio-group" style="margin-bottom: 0.5rem; display: flex; gap: 1rem;">
+                            <label><input type="radio" name="script_mode" value="auto" checked> Auto Generate</label>
+                            <label><input type="radio" name="script_mode" value="manual"> Manual Script</label>
+                        </div>
+                        <select id="selected_niche" class="select-niche-manual">
+                            <option value="psychology_secrets">🧠 Psychology Secrets</option>
+                            <option value="unbelievable_realities">📜 Unbelievable Realities</option>
+                            <option value="cosmic_mysteries">🌌 Cosmic Mysteries</option>
+                            <option value="stoic_quotes">🧘‍♂️ Stoic Quotes</option>
+                            <option value="trending">🔥 Trending Topics</option>
+                            <option value="satisfaction">😌 Satisfaction / ASMR</option>
+                        </select>
+                        <textarea id="manual_script_text" style="display:none; width: 100%; height: 100px; margin-top: 0.5rem; background: var(--bg-card); color: white; border: 1px solid var(--border-color); border-radius: var(--border-radius); padding: 0.5rem;" placeholder="Paste your script text here to generate a video based on it..."></textarea>
+                    </div>
+                    <button id="trigger-run-btn" class="btn btn-success btn-large">
+                        <span class="btn-pulse"></span> Trigger Single Automation Run Now
+                    </button>
+                </div>
+
+                <!-- Live Progress -->
+                <div class="progress-container" id="progress-container" style="display: none;">
+                    <div class="progress-header">
+                        <span class="step-label" id="step-label">Step: Script Generation</span>
+                        <span class="percent-label" id="percent-label">35%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" id="progress-bar-fill" style="width: 35%"></div>
+                    </div>
+                    <div class="progress-message" id="progress-message">Writing script outlines using Gemini...</div>
+                </div>
+
+                <!-- Console logs -->
+                <div class="console-wrapper">
+                    <div class="console-header">
+                        <span>Terminal Log Stream</span>
+                        <button id="clear-logs-btn" class="btn-text">Clear Console</button>
+                    </div>
+                    <div class="console-output" id="console-output">
+                        <div class="log-line system">[SYSTEM] Dashboard loaded. Ready for pipeline command.</div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Bottom Panel: Library & Video History -->
+        <section class="card library-section">
+            <h2 class="card-title"><span>📚</span> Library & Upload History</h2>
+            
+            <div class="library-grid" id="library-grid">
+                <!-- Fallback when empty -->
+                <div class="library-empty" id="library-empty">
+                    <span class="empty-icon">📭</span>
+                    <h3>No videos created yet</h3>
+                    <p>Trigger a run or wait for the scheduler to compile a video.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Video Modal Preview -->
+    <div class="modal" id="video-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close-btn">&times;</span>
+            <h3 id="modal-title" class="modal-title">Video Preview</h3>
+            <div class="video-player-container">
+                <video id="preview-video-player" controls width="100%"></video>
+            </div>
+            <div class="modal-details">
+                <p><strong>Niche:</strong> <span id="modal-niche">Space Facts</span></p>
+                <p><strong>Description:</strong></p>
+                <div class="modal-description-box" id="modal-desc"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js?v=4"></script>
+</body>
+</html>

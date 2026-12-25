@@ -1,0 +1,26 @@
+{
+    "gemini_api_key": "",
+    "openai_api_key": "",
+    "claude_api_key": "",
+    "pexels_api_key": "",
+    "elevenlabs_api_key": "",
+    "selected_niches": [
+        "psychology_secrets",
+        "unbelievable_realities",
+        "cosmic_mysteries",
+        "stoic_quotes",
+        "trending",
+        "satisfaction"
+    ],
+    "selected_voice": "en-US-GuyNeural",
+    "content_language": "english",
+    "daily_time_1": "12:00",
+    "daily_time_2": "18:00",
+    "daily_time_3": "21:00",
+    "scheduler_active": false,
+    "background_music": "default",
+    "video_format": "shorts",
+    "video_duration": 45,
+    "video_source": "pexels",
+    "active_style_id": ""
+}
